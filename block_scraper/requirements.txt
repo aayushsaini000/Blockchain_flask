@@ -1,2 +1,2 @@
-Scrapy==2.6.2
+Scrapy==2.20.0
 sendgrid==6.0.5
